@@ -1,0 +1,46 @@
+Some commands (not an exhaustive list) that Dernal has to offer is
+
+- **Detector**, a background task you can set up to passively track all things guild wars, including:
+  - When and who takes your territory, at what time, and how long it lasted
+  - When you take someone eles's territory, how long it lasted, and who it was taken from.
+  - A somewhat accurate list of attacking members, and what world they were on.
+  - Pings for when you lose a territory, and a customizable cooldown.
+  - Compatability with running with multiple guilds at once.
+  - A command which auto-fills what you are detecting, and allows you to remove it.
+- **Guild Commands**, a very expansive amount of commands, like:
+  - Overview: Allows you to get a quick overview of a guild, like level, online members, etc.
+  - Inactivity: A command which shows you the last login date of every single user, and organizes them in pages.
+  - Activity online_members: Shows a graph displaying the average amount of online members a guild has for the past day.
+  - Activity territories: Shows a graph displaying the amount of territories a guild has for the past 3 days.
+  - Activity total_members: Shows a graph displaying the total members a guild has for the past day.
+  - Activity wars: Shows a graph displaying the total amount of wars a guild has done over the past 3 days.
+  - Activity playtime: Shows the graph displaying the average amount of players online over the past day.
+  - Activity xp: Shows a bar graph displaying the total xp a guild has every day, for the past 2 weeks.
+  - Leaderboard xp: Shows a leaderboard of the top 10 guild's xp gained over the past 24 hours.
+  - Leaderboard wars: Shows a leaderboard of the top 10 guild's war amount.
+  - Leaderboard online_members: Shows a leaderboard of the top 10 guild's average amount of online players.
+  - Leaderboard playtime: Shows a leaderboard of the top 10 guild's playtime percentage.
+  - Leaderboard total_members: Shows a leaderboard of the top 10 guild's total members.
+- **Giveaway Commands**
+  - Allows configuiring what guild you want to track for weekly giveaways, and gives better odds to win the givaway based on serveral factors. For example, Having 300 minutes of playtime and 50m xp contributed over the past 7 days, along with weekly, will triple your chances of winning the giveaway versus someone who only did their weekly. All chances are hard-coded atm, however you can edit these as you like. This is primarily built for distributing tomes gained from weekly's, however this can be used for absolutely anything.
+- **Player Commands**, a couple of commands, like:
+  - Activity playtime: Shows the graph displaying the average amount minutes played every day for the past 2 weeks.
+  - Activity contribution: Shows the graph displaying the amount of XP contribution to the player's guild over the past 2 weeks.
+  - Activity mobs_killed: Shows the graph displaying the amount of mobs killed by the player over the past week.
+  - Activity wars: Shows the graph displaying the amount of wars completed by the player ofer the past week.
+  - Activity raids: Shows the graph displaying the amount of raids completed by the player over the past week.
+  - Activity raids_pie: Shows a pie chart displaying the percentages of different types of raids done for the user.
+  - Activity dungeons: Shows the graph displaying the amount of dungeons completed by the player over the past week.
+  - Activity dungeons_pie: Shows a pie chart displaying the percentages of different types of dungeons done for the user.
+  - leaderboard dungeons: Shows a top 10 list of the players with the most amount of dungeons completed.
+  - leaderboard playtime: Shows a top 10 list of the players with the most amount of playtime total.
+  - leaderboard pvp_kills: Shows a top 10 list of the players with the most amount of pvp kills..
+  - leaderboard raids: Shows a top 10 list of the players with the most amount of raids completed.
+  - leaderboard total_level: Shows a top 10 list of the players with the most amount of levels total.
+- **Territory Maps**, two commands that can:
+  - Map: Generates the current wynncraft territory map.
+  - Heatmap: Generates a heatmap for all territories.
+- **HQ Calculator**, a command that allows you to calculate the best HQ locations based on strength
+  - Based on what your guild owns, or can be switched for the best hq in the whole map.
+- **Overview**, a command that shows stats like:
+  - Owner, Online, Total members, Wars and territory count, Top Season Ratings and Top Contributing Members.
